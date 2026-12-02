@@ -15,13 +15,13 @@ cask "tobari" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Tobari.app"
   binary "#{appdir}/Tobari.app/Contents/MacOS/tobarid", target: "tobari"
 
-  uninstall quit:      "tech.sipki.tobari",
-            launchctl: "tech.sipki.tobari.daemon"
+  uninstall launchctl: "tech.sipki.tobari.daemon",
+            quit:      "tech.sipki.tobari"
 
   zap trash: [
     "~/.tobari",
