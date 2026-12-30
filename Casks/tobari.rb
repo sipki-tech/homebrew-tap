@@ -1,6 +1,6 @@
 cask "tobari" do
-  version "0.2.3"
-  sha256 "856ee5f187c9703e2bd17ae890b894694f0fdcdef699c64af2528b94013b9138"
+  version "0.3.0"
+  sha256 "a5c5d58a723ed58246e5d22ad1171930eae05a28f6d8b895f79113ade354acbd"
 
   url "https://tobari.sipki.tech/download/Tobari-#{version}-arm64.dmg"
   name "Tobari"
